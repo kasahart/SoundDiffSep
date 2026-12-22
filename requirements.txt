@@ -136,7 +136,7 @@ pathspec==0.12.1
 pb-bss-eval==0.0.2
 pesq==0.0.4
 pexpect==4.9.0
-pillow==11.2.1
+pillow==12.3.0
 platformdirs==4.3.8
 pluggy==1.6.0
 pooch==1.8.2
