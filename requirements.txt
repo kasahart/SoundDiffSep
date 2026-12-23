@@ -212,7 +212,7 @@ typing-inspection==0.4.1
 typing_extensions==4.12.2
 tzdata==2025.2
 uri-template==1.3.0
-urllib3==2.4.0
+urllib3==2.8.0
 wandas==0.1.5
 waveform-analysis @ git+https://github.com/endolith/waveform-analysis.git@baece1e4db3fa2324090086efe1d74cce314e65b
 wcwidth==0.2.13
